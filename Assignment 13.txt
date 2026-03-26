@@ -1,0 +1,23 @@
+Assignment 13
+
+Que2 : Set a paragraph's font size to 1.5 rem and explain how it behaves on different devices ?
+
+ANS : * rem means "root em" - it is based on the font size of the root element (<html>).
+      * By default, most browsers set:
+         1) 1rem = 16px
+         2) 1.5rem = 24px
+
+On different devices :
+
+mobile, tablet, laptop :
+    * The size stays consistent relative to the root font size.
+    * If the browser default is 16px- text will be 24px on all devices.
+If user changes setting : 
+    * Example: user increase browser font size to 20px.
+    * Then: 1.5rem = 30px.
+    * Text becomes bigger automatically (good for accessibility).
+Why use rem ?
+   * Consistent sizing across devices.
+   * Respects user setting (accessibility friendly).
+   * Easier to scale entire layout.
+  
